@@ -10,7 +10,7 @@ export default function Shop() {
     <>
       <Bannershop/>
       <Popular/>   
-    <Offers/>
+      <Offers/>
       <Newcollections/>
       <Newletter/>
     </>

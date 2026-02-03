@@ -1,0 +1,72 @@
+/* Footer.css */
+.footer {
+    padding: 20px 0; /* Add padding to the footer */
+}
+
+.image {
+    display: flex;
+    flex-direction: column; /* Stack image and heading */
+    align-items: center; /* Center horizontally */
+    margin: 20px 0;
+}
+
+.image h1 {
+    margin-top: 10px;
+    font-size: calc(1.5rem + 1vw); /* Responsive font size */
+    font-weight: 600;
+}
+
+.links-footer {
+    display: flex;
+    flex-wrap: wrap; /* Allow links to wrap on smaller screens */
+    justify-content: center; /* Center links horizontally */
+    gap: 1rem; /* Add some gap between links */
+}
+
+.links-footer a {
+    text-decoration: none;
+    color: rgb(109, 109, 109);
+    font-size: 1rem; /* Use rem for font size */
+    padding: 0.5rem 1rem; /* Add padding to links */
+    border-radius: 5px; /* Optional: Add rounded corners */
+    transition: 0.3s; /* Add transition for hover effect */
+}
+
+.links-footer a:hover {
+    color: #007bff; /* Example hover color */
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px; /* Space below icons */
+}
+
+.rights {
+    font-size: 0.9rem; /* Slightly smaller font size for copyright */
+}
+
+/* Media Queries - Refine as needed */
+@media (max-width: 768px) {
+    .image h1 {
+        font-size: 1.8rem;
+    }
+
+    .links-footer a {
+        font-size: 0.9rem;
+    }
+
+    .icon {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .image h1 {
+        font-size: 1.5rem;
+    }
+
+    .links-footer a {
+        font-size: 0.85rem;
+    }
+}

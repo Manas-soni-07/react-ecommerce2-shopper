@@ -1,0 +1,60 @@
+/* Item.css */
+.item {
+    width: 100%; /* Take full width of container */
+    display: flex;
+    flex-direction: column; /* Arrange image, name, and prices vertically */
+    align-items: center; /* Center content horizontally */
+    padding: 10px; /* Add some padding */
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.item p {
+    margin: 6px 0;
+    text-align: center; /* Center the product name */
+}
+
+.item img {
+    max-width: 100%; /* Image takes full width of container */
+    height: auto; /* Maintain aspect ratio */
+    display: block; /* Prevent image from adding extra space */
+    margin-bottom: 10px; /* Add margin below the image */
+}
+
+.item-prices {
+    display: flex;
+    gap: 10px;
+    justify-content: center; /* Center prices horizontally */
+}
+
+.item-price-new {
+    color: #171b22;
+    font-size: 1rem; /* Use rem or responsive units */
+    font-weight: 600;
+}
+
+.item-price-old {
+    color: #8c8c8c;
+    font-size: 1rem; /* Use rem or responsive units */
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
+.item:hover {
+    transform: scale(1.05);
+    transition: 0.3s; /* Reduced transition time */
+}
+
+/* Media Queries - Refine as needed */
+@media (max-width: 768px) {
+    .item {
+        padding: 5px;
+    }
+
+    .item p {
+        font-size: 0.9rem;
+    }
+
+    .item-prices {
+        font-size: 0.8rem;
+    }
+}

@@ -1,0 +1,97 @@
+/* Offers.css */
+.offers {
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    padding: 30px; /* Consistent padding */
+    align-items: center; /* Vertically align content */
+}
+
+.offers-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px; /* Add some padding */
+}
+
+.heading_one {
+    color: #171717;
+    font-size: calc(2rem + 3vw); /* Responsive font sizing */
+    font-weight: 500;
+    margin-bottom: 0.5rem; /* Adjust margin */
+}
+
+.heading_two {
+    color: #171717;
+    font-size: calc(2rem + 3vw); /* Responsive font sizing */
+    font-weight: 500;
+    margin-bottom: 1rem; /* Adjust margin */
+}
+
+.pline {
+    color: #171717;
+    font-size: calc(1rem + 0.5vw); /* Responsive font sizing */
+    font-weight: 400;
+    margin-bottom: 1.5rem; /* Adjust margin */
+}
+
+.left_btn {
+    width: auto; /* Make button width adjust to content */
+    max-width: 270px; /* Set a maximum width */
+    height: auto; /* Make button height adjust to content */
+    padding: 15px 30px; /* Adjust padding */
+    border-radius: 35px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 1.2rem; /* Use rem or responsive units */
+    font-weight: 400; /* Use a more common font weight */
+    cursor: pointer;
+    white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+.offers-right {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center image */
+    padding: 20px; /* Add some padding */
+}
+
+.offers-right img {
+    max-width: 100%; /* Image takes full width of container */
+    height: auto; /* Maintain aspect ratio */
+    display: block; /* Prevent image from adding extra space */
+}
+
+/* Media Queries - Refine as needed */
+@media (max-width: 992px) {
+    .offers-left, .offers-right {
+        text-align: center; /* Center text on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .heading_one, .heading_two {
+        font-size: calc(1.5rem + 2vw);
+    }
+
+    .pline {
+        font-size: calc(0.9rem + 0.4vw);
+    }
+
+    .left_btn {
+      font-size: 1rem;
+      padding: 10px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .heading_one, .heading_two {
+        font-size: 2rem;
+    }
+
+    .pline {
+        font-size: 1rem;
+    }
+    .left_btn{
+        margin: auto;
+    }
+}

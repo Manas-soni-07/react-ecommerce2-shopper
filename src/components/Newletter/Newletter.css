@@ -1,0 +1,93 @@
+/* Newletter.css */
+.Newletter {
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    padding: 30px 0; /* Add some padding */
+  }
+  
+  .nl_main {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center horizontally */
+    padding: 20px;
+  }
+  
+  .heading_nl {
+    color: #171717;
+    font-size: calc(2rem + 1.5vw); /* Responsive font sizing */
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 1rem;
+  }
+  
+  .nl_p {
+    color: #171717;
+    font-size: calc(1rem + 0.5vw); /* Responsive font sizing */
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .email-form {
+    border-radius: 35px;
+    border: 1px solid rgb(225, 225, 225);
+    width: 100%; /* Full width in container */
+    max-width: 500px; /* Max width on large screens */
+    background: transparent;
+    padding: 0.5rem;
+  }
+  
+  .email-form input {
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    width: 75%;
+    padding-left: 1rem;
+    background: transparent;
+    flex: 1; /* Input takes available space */
+    border-radius: 0; /* Reset border radius for input */
+  }
+  
+  .nl_btn {
+    border-radius: 35px;
+    padding: 0.75rem 1.5rem;
+    background: #000;
+    color: white;
+    font-size: 1rem;
+    font-weight: 400;
+    cursor: pointer;
+    border: none;
+    white-space: nowrap; /* Prevent button text from wrapping */
+  }
+  
+  /* Media queries (refine as needed) */
+  @media (max-width: 768px) {
+    .heading_nl {
+      font-size: 2rem;
+    }
+  
+    .nl_p {
+      font-size: 1rem;
+    }
+  
+    .email-form {
+      padding: 0.5rem;
+
+      flex-direction: column; /* Stack form elements vertically */
+    }
+  
+    .email-form input {
+      margin-bottom: 10px; /* Add margin between stacked elements */
+      border-radius: 5px; /* Add some border-radius to the input */
+    width: 70%;
+
+    }
+  
+    .nl_btn {
+      border-radius: 35px;
+      border-radius: 99px;
+      border-radius: 30px;
+      font-size: .9rem;
+      width: 30%;
+  }
+  }
+  

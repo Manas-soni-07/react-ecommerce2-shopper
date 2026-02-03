@@ -1,0 +1,58 @@
+/* Newcollections.css */
+.Newcollections {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px; /* Add some padding */
+}
+
+.heading_nc {
+    color: #171717;
+    font-size: calc(1.5rem + 1vw); /* Responsive font sizing */
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.heading_nc hr {
+    width: 200px;
+    margin: 10px auto;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+}
+
+.collections {
+    width: 100%; /* Make sure the row takes full width */
+    margin-top: 30px; /* Adjust margin */
+    gap: 0px; /* Adjust gap */
+}
+
+
+.item-col { /* Style the individual item container */
+    padding: 10px; /* Add padding around items */
+    display: flex;  /* Ensure the item takes full width of the column */
+}
+
+/* Media queries - refine as needed */
+@media (max-width: 768px) {
+    .heading_nc {
+        font-size: 1.8rem;
+    }
+
+    .collections {
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+    .item-col {
+      padding: 5px;
+    }
+}
+
+@media (max-width: 576px) { /* Example for smaller screens */
+  .heading_nc {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,29 @@
+.description-tabs{
+    display: flex;
+    margin-top: 50px;
+}
+.description-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    border: 1px solid #d0d0d0;
+    font-weight: 600;
+    padding: 10px 20px;
+
+    
+    
+}
+.description-section .reviews{
+    background-color: #fbfbfb;
+    /* cursor: pointer; */
+    color: #555;
+}
+.description-details{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    border: 1px solid #d0d0d0;
+
+}
